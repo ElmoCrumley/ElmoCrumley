@@ -8,7 +8,7 @@ Java, SQL, Git, IntelliJ IDEA, Maven/Gradle, JUnit, HTML/CSS
 OOP, SOLID, algorithms, data structures, design patterns, system design fundamentals, REST
 
 ### Domain Expertise
-Construction: engineering calculations, cost estimation, project workflows
+Construction (warehouses): engineering calculations, cost estimation, project workflows
 Finance: budgeting, cost analysis, reporting
 
 ### Methods & Practices
